@@ -1,0 +1,6 @@
+export { Dashboard } from './Dashboard'
+export { WelcomeSection } from './WelcomeSection'
+export { DailyProgress } from './DailyProgress'
+export { UpcomingActivity } from './UpcomingActivity'
+export { TaskStats } from './TaskStats'
+export { QuickActions } from './QuickActions'
